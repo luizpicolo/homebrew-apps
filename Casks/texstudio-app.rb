@@ -1,4 +1,4 @@
-cask "texstudio" do
+cask "texstudio-app" do
   version "4.9.10"
   sha256 :no_check
 

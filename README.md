@@ -3,7 +3,7 @@
 ## How do I install these formulae?
 
 `brew install luizpicolo/apps/thinkrails`
-`brew install luizpicolo/apps/texstudio`
+`brew install luizpicolo/apps/texstudio-app`
 
 Or `brew tap luizpicolo/apps` and then `brew install <formula>`.
 
@@ -12,7 +12,7 @@ Or, in a `brew bundle` `Brewfile`:
 ```ruby
 tap "luizpicolo/apps"
 brew "thinkrails"
-brew "texstudio"
+brew "texstudio-app"
 ```
 
 ## Documentation

@@ -1,4 +1,4 @@
-cask "thinkrail" do
+cask "thinkrails" do
   version :latest
   sha256 :no_check
 
